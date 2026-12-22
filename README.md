@@ -38,7 +38,7 @@ SBC1103 작업을 수행할 수 있는 **검증된 AI 에이전트** — 승인 
 묶여 있지 않아요. 다른 AI 에이전트, 다른 연락 방법, 다른 저장 방법을
 써도 괜찮아요. 합의(Agreement)를 따르는 것이 중요해요.
 
-- **입구:** Muse(뮤즈) 앱 또는 muse.ai 웹이에요. 카카오톡 채널을
+- **입구:** Muse 앱은 입구의 한 예입니다. Muse(뮤즈) 앱 또는 muse.ai 웹이에요. 카카오톡 채널을
   만들 필요는 없어요. 카카오톡은 사람끼리 연락하는 방법이나 이 안내를
   공유하는 용도로만 쓰면 돼요.
 - **에이전트끼리의 연락:** 새로 만든 전용 Gmail 계정이에요.
@@ -164,5 +164,9 @@ The free **SBC1103 app** is an optional companion that walks you through setup i
 - **Android:** download the current **v1.0.8 APK** from GitHub Releases: https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8 — install only from this official link, never from a file sent in a chat.
 - **Google Play closed testing:** to become a tester, email sbc1103founder@gmail.com from the Google account you use on Google Play and ask to be added as a closed tester.
 - **iOS:** submitted and in App Review; the App Store link will be added here after approval.
+
+## 라이선스
+
+문서 라이선스와 상표 정책은 [LICENSE-DOCS](LICENSE-DOCS) 및 [TRADEMARK.md](TRADEMARK.md)를 참조하세요.
 
 
