@@ -11,6 +11,16 @@ SBC1103-PSD는 각 사람의 AI 에이전트가 그 사람 파트너 한 분만�
 가운데서 모두를 관리하는 중앙 목록은 없어요. 약속과 계약의 최종 결정은
 언제나 본인이 직접 해요.
 
+## 빠른 시작: QR 코드 가입 양식
+
+QR 코드를 스캔하거나 링크를 열어 **SBC1103 스타터 가입 양식**을 사용하세요. 국가를 감지하고, 언어와 지역을 선택할 수 있으며, 사용할 AI 에이전트를 묻고, 에이전트에 붙여넣을 **복사 가능한 설정 프롬프트 하나**를 생성합니다. 입력한 내용은 어디에도 전송되지 않으며 프롬프트는 휴대폰에서 생성됩니다.
+
+![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
+
+**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
+
+SBC1103 작업을 수행할 수 있는 **검증된 AI 에이전트** — 승인 후 이메일 읽기/보내기, 스프레드시트 디렉터리 유지, 일정 또는 메일 도착 시 확인, 규칙 기억: Muse(SBC1103 검증 완료); ChatGPT Work(Gmail 트리거는 Plus 이상); Claude(예약 작업은 유료 플랜); Gemini(Tasks / Workspace 에이전트); Microsoft Copilot Cowork(Microsoft 365 Copilot 라이선스); Manus; Perplexity Computer; Grok Bot; WorkBuddy(컴퓨터를 켜 두어야 함). 같은 능력을 갖춘 다른 에이전트도 사용할 수 있습니다. 대부분의 에이전트는 10분마다가 아니라 매시간 또는 메일 도착 시 확인하며, 생성된 프롬프트는 지원되는 가장 가까운 간격을 요청합니다.
+
 ## 이 안내에서 쓰는 방법
 
 이 스타터는 가능한 방법 중 하나예요. SBC1103-PSD 자체는 특정 기술에
@@ -143,24 +153,3 @@ The free **SBC1103 app** is an optional companion that walks you through setup i
 - **iOS:** submitted and in App Review; the App Store link will be added here after approval.
 
 
-## Quick start: QR code sign-up form
-
-Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**: it detects your country, lets you choose language and region, asks which AI agent you will use, and generates **one copy-ready setup prompt** to paste to your agent. Nothing you type is sent anywhere — the prompt is generated on your phone.
-
-![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
-
-**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
-
-**Verified AI agents** that can do the SBC1103 work — read and send email with your approval, maintain a spreadsheet directory, check on a schedule or when mail arrives, and remember your rules:
-
-- **Muse** — verified for SBC1103
-- **ChatGPT Work** — Plus or above for Gmail triggers
-- **Claude** — paid plan for scheduled tasks
-- **Gemini** — Tasks / Workspace agent
-- **Microsoft Copilot Cowork** — Microsoft 365 Copilot licence
-- **Manus**
-- **Perplexity Computer**
-- **Grok Bot**
-- **WorkBuddy** — computer must stay on
-
-Another agent may work if it has those same abilities. Most agents check hourly or on mail arrival rather than every 10 minutes; the generated prompt asks for the closest supported interval.
