@@ -19,6 +19,8 @@ QR 코드를 스캔하거나 링크를 열어 **SBC1103 스타터 가입 양식*
 
 **Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
 
+**동영상 보기:** [QR 코드로 SBC1103 가입 — 스캔, 입력, 복사, 붙여넣기](https://youtu.be/xm2emc_LiS4)
+
 SBC1103 작업을 수행할 수 있는 **검증된 AI 에이전트** — 승인 후 이메일 읽기/보내기, 스프레드시트 디렉터리 유지, 일정 또는 메일 도착 시 확인, 규칙 기억: Muse(SBC1103 검증 완료); ChatGPT Work(Gmail 트리거는 Plus 이상); Claude(예약 작업은 유료 플랜); Gemini(Tasks / Workspace 에이전트); Microsoft Copilot Cowork(Microsoft 365 Copilot 라이선스); Manus; Perplexity Computer; Grok Bot; WorkBuddy(컴퓨터를 켜 두어야 함). 같은 능력을 갖춘 다른 에이전트도 사용할 수 있습니다. 대부분의 에이전트는 10분마다가 아니라 매시간 또는 메일 도착 시 확인하며, 생성된 프롬프트는 지원되는 가장 가까운 간격을 요청합니다.
 
 **원카피 패키지를 AI 에이전트에 보낸 후에는 무슨 일이 일어나나요?**
