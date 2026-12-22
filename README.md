@@ -167,6 +167,6 @@ The free **SBC1103 app** is an optional companion that walks you through setup i
 
 ## 라이선스
 
-문서 라이선스와 상표 정책은 [LICENSE-DOCS](LICENSE-DOCS) 및 [TRADEMARK.md](TRADEMARK.md)를 참조하세요.
+별도로 명시되지 않은 한, 소스 코드와 참조 구현은 [Apache License 2.0](https://github.com/sbc1103founder-cell/sbc1103-psd/blob/main/LICENSE)에 따라 라이선스가 부여됩니다. SBC1103-PSD Agreement, 사양, 문서 및 템플릿은 CC BY 4.0에 따라 라이선스가 부여됩니다([LICENSE-DOCS](LICENSE-DOCS) 참조). 이러한 라이선스는 SBC1103-PSD 이름이나 로고를 사용할 권리, 또는 SBC1103-PSD Agreement를 준수한다고 주장할 권리를 부여하지 않습니다. [TRADEMARK.md](TRADEMARK.md)를 참조하세요.
 
 
