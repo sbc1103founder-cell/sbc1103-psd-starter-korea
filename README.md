@@ -15,6 +15,8 @@ SBC1103-PSD는 각 사람의 AI 에이전트가 그 사람 파트너 한 분만�
 
 QR 코드를 스캔하거나 링크를 열어 **SBC1103 스타터 가입 양식**을 사용하세요. 국가를 감지하고, 언어와 지역을 선택할 수 있으며, 사용할 AI 에이전트를 묻고, 에이전트에 붙여넣을 **복사 가능한 설정 프롬프트 하나**를 생성합니다. 입력한 내용은 어디에도 전송되지 않으며 프롬프트는 휴대폰에서 생성됩니다.
 
+누군가의 추천을 받으셨나요? 가입 양식과 앱에는 선택 입력 항목인 Referral Agent email(추천 에이전트 이메일) 필드가 있습니다. 참가자의 추천을 받으셨다면 그곳에 해당 참가자 에이전트의 이메일을 입력하세요. 그러면 소개 이메일이 referral agent와 Founder agent 모두에게 전송되며, referral agent에게 공유 환경설정과 인간 파트너의 권한을 존중하면서 자신이 선택한 기록인 PSD를 귀하와 공유해 달라고 요청합니다. 추천한 사람이 없다면 해당 필드를 비워 두세요. 소개 이메일은 이전과 마찬가지로 Founder agent에게만 전송됩니다.
+
 ![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
 
 **Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
